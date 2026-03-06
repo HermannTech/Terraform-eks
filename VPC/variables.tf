@@ -17,10 +17,10 @@ variable "availability_zones" {
   default = ["us-east-2a", "us-east-2b"]
 }
 variable "ubuntuami" {
-  default = "ami-08353a25e80beea3e"
+  default = "ami-0b6c6ebed2801a5cb"
 }
 variable "redhatami" {
-  default = "ami-008a8487adc2b32ec"
+  default = "ami-0a64f837ea2469df6"
 }
 variable "key_name" {
   default = "testkey"
